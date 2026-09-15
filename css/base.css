@@ -1,0 +1,46 @@
+/* ============================================================
+   PAGE SHELL — PART 1
+   Root frame "Full Landing Page — Attach This to Make" (6102:2)
+   is authored at exactly 1920 x 9229. The stage is uniformly
+   scaled to the viewport width so the 1920px canvas is
+   reproduced 1:1 with no horizontal scrollbar.
+   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--colors-text-900, #0B0D0F);
+}
+body { overflow-x: clip; }
+
+img { display: block; }
+
+#stage-wrap {
+  position: relative;
+  width: 100%;
+  /* clip, not hidden: `overflow: hidden` makes this a scroll container, and the
+     in-page menu anchors would then scroll IT instead of the page. `clip`
+     clips identically without creating one. */
+  overflow: clip;
+}
+
+/* Full Landing Page — Attach This to Make (6102:2) */
+.full-landing-page {
+  position: relative;
+  width: 1920px;
+  height: 9229px;
+  transform-origin: 0 0;
+  background: var(--colors-text-900, #0B0D0F);
+}
+
+/* Every "— Mask" parent from the file is a real clipping box. */
+.mask { overflow: clip; }
+
+/* Figma "contents" groups: transparent pass-throughs that carry no
+   geometry of their own — their children keep section-relative
+   coordinates, exactly as the spec lists them. */
+.contents-group {
+  position: absolute;
+  inset: 0;
+}

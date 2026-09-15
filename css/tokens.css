@@ -1,0 +1,50 @@
+/* ============================================================
+   PART 2 — DESIGN TOKENS
+   Exact output of get_variable_defs on 6102:2.
+   ============================================================ */
+:root {
+  /* Colour — text */
+  --colors-text-900: #0b0d0f;
+  --colors-text-500: #292c30;
+  --colors-text-100: #d4d5d6;
+  --colors-text-50:  #e7e7e8;
+
+  /* Colour — primary */
+  --colors-primary-500: #e75146;
+  --colors-primary-900: #39100d;
+
+  /* Colour — secondary */
+  --colors-secondary-200: #badde4;
+  --colors-secondary-500: #25a0b3;
+  --colors-secondary-800: #083036;
+  --colors-secondary-900: #083036;
+
+  /* Colour — tertiary */
+  --colors-tertiary-100: #0b0d0f;
+  --colors-tertiary-500: #4882c9;
+  --colors-tertiary-900: #0b1828;
+
+  /* Colour — neutral */
+  --neutral-900: #0b0d0f;
+  --neutral-800: #292c30;
+
+  /* Colour — background / misc */
+  --colors-background-primary:   #ffffff;
+  --colors-background-secondary: #f5f5f5;
+  --colors-misc-white:           #ffffff;
+
+  /* Radius + spacing */
+  --radius-12:  12px;
+  --spacing-32: 32px;
+
+  /* Shadow colours */
+  --_shadow-colors-sm: rgba(0, 0, 0, 0.05);  /* #0000000d */
+  --_shadow-colors-md: rgba(0, 0, 0, 0.10);  /* #0000001a */
+  --_shadow-colors-xl: rgba(0, 0, 0, 0.10);  /* #0000001a */
+}
+
+/* Effect styles, exactly as defined in the file. */
+.shadow-sm { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); }
+.shadow-md { box-shadow: 0 4px 6px 0 rgba(0, 0, 0, 0.10); }
+.shadow-lg { box-shadow: 0 10px 15px 0 rgba(0, 0, 0, 0.10); }
+.shadow-xl { box-shadow: 0 20px 25px 0 rgba(0, 0, 0, 0.10); }

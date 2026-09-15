@@ -1,0 +1,167 @@
+/* ============================================================
+   PART 5 — MOTION: SCROLL-TRIGGERED TIMING
+
+   Generated from the PART 5 tables. Every delay and duration is
+   the bold value from the spec, verbatim. Easing on every eased
+   transition is ease-out -> cubic-bezier(0, 0, 0.58, 1).
+
+   The animated offset rides on the independent `translate`
+   property so it composes with, rather than overwrites, the
+   static `transform` many of these layers already carry
+   (translateY(-50%), translateX(-100%), rotate(90deg) parents).
+   ============================================================ */
+
+:root { --ease-out: cubic-bezier(0, 0, 0.58, 1); }
+
+[data-anim] { will-change: translate, opacity; }
+
+/* ---------- S1 Hero Section (6102:3) ---------- */
+[data-anim="6102:7"] { opacity: 0; transition: opacity 1700ms var(--ease-out) 0ms; }
+[data-anim="6102:7"].is-in { opacity: 1; }
+[data-anim="6102:8"] { opacity: 0; transition: opacity 1700ms var(--ease-out) 0ms; }
+[data-anim="6102:8"].is-in { opacity: 1; }
+[data-anim="6102:10"] { translate: 0 198px; transition: translate 1500ms var(--ease-out) 460ms; }
+[data-anim="6102:10"].is-in { translate: 0 0; }
+[data-anim="6102:11"] { opacity: 0; transition: opacity 1064ms var(--ease-out) 460ms; }
+[data-anim="6102:11"].is-in { opacity: 1; }
+[data-anim="6102:13"] { translate: 0 173px; transition: translate 1500ms var(--ease-out) 1524ms; }
+[data-anim="6102:13"].is-in { translate: 0 0; }
+[data-anim="6102:15"] { translate: 0 58px; transition: translate 1901ms var(--ease-out) 3024ms; }
+[data-anim="6102:15"].is-in { translate: 0 0; }
+[data-anim="6102:16"] { opacity: 0; transition: opacity 1500ms var(--ease-out) 4925ms; }
+[data-anim="6102:16"].is-in { opacity: 1; }
+[data-anim="6102:18"] { translate: 0 29px; transition: translate 1500ms var(--ease-out) 4925ms; }
+[data-anim="6102:18"].is-in { translate: 0 0; }
+[data-anim="6102:20"] { translate: 29px 0; transition: translate 1500ms var(--ease-out) 4925ms; }
+[data-anim="6102:20"].is-in { translate: 0 0; }
+[data-anim="6102:22"] { opacity: 0; transition: opacity 1500ms var(--ease-out) 6425ms; }
+[data-anim="6102:22"].is-in { opacity: 1; }
+[data-anim="6102:24"] { translate: 0 29px; transition: translate 1500ms var(--ease-out) 6425ms; }
+[data-anim="6102:24"].is-in { translate: 0 0; }
+[data-anim="6102:26"] { translate: 29px 0; transition: translate 1500ms var(--ease-out) 6425ms; }
+[data-anim="6102:26"].is-in { translate: 0 0; }
+/* ---------- S2 Proofbar (6102:97) ---------- */
+[data-anim="6102:314"] { translate: -1000px 0; transition: translate 1500ms var(--ease-out) 0ms; }
+[data-anim="6102:314"].is-in { translate: 0 0; }
+[data-anim="6102:245"] { translate: -1000px 0; transition: translate 1500ms var(--ease-out) 500ms; }
+[data-anim="6102:245"].is-in { translate: 0 0; }
+[data-anim="6102:173"] { translate: -1000px 0; transition: translate 1500ms var(--ease-out) 1000ms; }
+[data-anim="6102:173"].is-in { translate: 0 0; }
+[data-anim="6102:98"] { translate: -1000px 0; transition: translate 1500ms var(--ease-out) 1500ms; }
+[data-anim="6102:98"].is-in { translate: 0 0; }
+/* ---------- S3 Positioning Intro (6102:441) ---------- */
+[data-anim="6102:446"] { translate: 0 158px; transition: translate 1500ms var(--ease-out) 0ms; }
+[data-anim="6102:446"].is-in { translate: 0 0; }
+[data-anim="6102:444"] { translate: 0 144px; transition: translate 1500ms var(--ease-out) 1000ms; }
+[data-anim="6102:444"].is-in { translate: 0 0; }
+[data-anim="6102:449"] { translate: 0 -420px; transition: translate 1500ms var(--ease-out) 2500ms; }
+[data-anim="6102:449"].is-in { translate: 0 0; }
+[data-anim="6102:448"] { translate: 0 420px; transition: translate 1500ms var(--ease-out) 4000ms; }
+[data-anim="6102:448"].is-in { translate: 0 0; }
+/* ---------- S4 Core Services (6102:478) ---------- */
+[data-anim="6102:482"] { translate: 0 67px; transition: translate 1500ms var(--ease-out) 0ms; }
+[data-anim="6102:482"].is-in { translate: 0 0; }
+[data-anim="6102:484"] { translate: 0 38px; transition: translate 1500ms var(--ease-out) 298ms; }
+[data-anim="6102:484"].is-in { translate: 0 0; }
+[data-anim="6102:487"] { translate: -400px 0; transition: translate 1500ms var(--ease-out) 1729ms; }
+[data-anim="6102:487"].is-in { translate: 0 0; }
+[data-anim="6102:491"] { translate: -800px 0; transition: translate 1500ms var(--ease-out) 2729ms; }
+[data-anim="6102:491"].is-in { translate: 0 0; }
+[data-anim="6102:495"] { translate: -1200px 0; transition: translate 1500ms var(--ease-out) 3729ms; }
+[data-anim="6102:495"].is-in { translate: 0 0; }
+[data-anim="6102:499"] { translate: -1600px 0; transition: translate 1500ms var(--ease-out) 4729ms; }
+[data-anim="6102:499"].is-in { translate: 0 0; }
+[data-anim="6102:503"] { translate: -2400px 0; transition: translate 1500ms var(--ease-out) 5729ms; }
+[data-anim="6102:503"].is-in { translate: 0 0; }
+/* ---------- S5 The Chronon Standard (6102:556) ---------- */
+[data-anim="6102:579"] { translate: -600px 0; transition: translate 1500ms var(--ease-out) 0ms; }
+[data-anim="6102:579"].is-in { translate: 0 0; }
+[data-anim="6102:559"] { translate: 220px 0; transition: translate 1500ms var(--ease-out) 1500ms; }
+[data-anim="6102:559"].is-in { translate: 0 0; }
+[data-anim="6102:561"] { translate: 0 79px; transition: translate 1500ms var(--ease-out) 2350ms; }
+[data-anim="6102:561"].is-in { translate: 0 0; }
+[data-anim="6102:563"] { translate: 0 163px; transition: translate 1500ms var(--ease-out) 3850ms; }
+[data-anim="6102:563"].is-in { translate: 0 0; }
+[data-anim="6102:564"] { translate: 900px 0; transition: translate 2500ms var(--ease-out) 5350ms; }
+[data-anim="6102:564"].is-in { translate: 0 0; }
+[data-anim="6102:574"] { opacity: 0; transition: opacity 2000ms var(--ease-out) 7851ms; }
+[data-anim="6102:574"].is-in { opacity: 1; }
+[data-anim="6102:575"] { translate: 0 29px; transition: translate 2000ms var(--ease-out) 7850ms; }
+[data-anim="6102:575"].is-in { translate: 0 0; }
+[data-anim="6102:576"] { translate: 0 29px; transition: translate 2000ms var(--ease-out) 7850ms; }
+[data-anim="6102:576"].is-in { translate: 0 0; }
+/* ---------- S6 Differentiator (6102:634) ---------- */
+[data-anim="6102:637"] { translate: 0 173px; transition: translate 1500ms var(--ease-out) 0ms; }
+[data-anim="6102:637"].is-in { translate: 0 0; }
+[data-anim="6102:639"] { translate: 0 144px; transition: translate 1500ms var(--ease-out) 1500ms; }
+[data-anim="6102:639"].is-in { translate: 0 0; }
+/* ---------- S7 Ethymology (6102:655) ---------- */
+[data-anim="6102:661"] { translate: -1800px 0; transition: translate 1500ms var(--ease-out) 0ms; }
+[data-anim="6102:661"].is-in { translate: 0 0; }
+[data-anim="6102:658"] { translate: 0 79px; transition: translate 1500ms var(--ease-out) 1500ms; }
+[data-anim="6102:658"].is-in { translate: 0 0; }
+[data-anim="6102:660"] { translate: 0 288px; transition: translate 1500ms var(--ease-out) 3000ms; }
+[data-anim="6102:660"].is-in { translate: 0 0; }
+/* ---------- S8 What We Believe (6102:683) ---------- */
+[data-anim="6102:685"] { translate: 0 79px; transition: translate 1500ms var(--ease-out) 0ms; }
+[data-anim="6102:685"].is-in { translate: 0 0; }
+[data-anim="6102:695"] { translate: -1500px 0; transition: translate 1500ms var(--ease-out) 1500ms; }
+[data-anim="6102:695"].is-in { translate: 0 0; }
+[data-anim="6102:688"] { translate: -800px 0; transition: translate 1500ms var(--ease-out) 3000ms; }
+[data-anim="6102:688"].is-in { translate: 0 0; }
+[data-anim="6102:703"] { translate: 1600px 0; transition: translate 1500ms var(--ease-out) 4500ms; }
+[data-anim="6102:703"].is-in { translate: 0 0; }
+[data-anim="6102:710"] { translate: 800px 0; transition: translate 1500ms var(--ease-out) 6000ms; }
+[data-anim="6102:710"].is-in { translate: 0 0; }
+/* ---------- S9 Network / Reach (6102:752) ---------- */
+[data-anim="6102:754"] { translate: 0 158px; transition: translate 1500ms var(--ease-out) 0ms; }
+[data-anim="6102:754"].is-in { translate: 0 0; }
+[data-anim="6102:756"] { translate: 0 108px; transition: translate 1500ms var(--ease-out) 1500ms; }
+[data-anim="6102:756"].is-in { translate: 0 0; }
+/* ---------- S11 Sustainability (6140:488) ---------- */
+[data-anim="6102:777"] { opacity: 0; transition: opacity 1250ms var(--ease-out) 0ms; }
+[data-anim="6102:777"].is-in { opacity: 1; }
+[data-anim="6102:779"] { translate: 0 70px; transition: translate 1697ms var(--ease-out) 1250ms; }
+[data-anim="6102:779"].is-in { translate: 0 0; }
+[data-anim="6102:781"] { translate: 0 58px; transition: translate 1700ms var(--ease-out) 2947ms; }
+[data-anim="6102:781"].is-in { translate: 0 0; }
+/* ---------- S12 Closing CTA + Footer (6140:489) ---------- */
+[data-anim="6102:853"] { opacity: 0; transition: opacity 1200ms var(--ease-out) 0ms; }
+[data-anim="6102:853"].is-in { opacity: 1; }
+[data-anim="6102:852"] { opacity: 0; transition: opacity 1500ms var(--ease-out) 0ms; }
+[data-anim="6102:852"].is-in { opacity: 1; }
+[data-anim="6102:801"] { opacity: 0; transition: opacity 1250ms var(--ease-out) 203ms; }
+[data-anim="6102:801"].is-in { opacity: 1; }
+[data-anim="6102:855"] { translate: 0 198px; transition: translate 1500ms var(--ease-out) 500ms; }
+[data-anim="6102:855"].is-in { translate: 0 0; }
+[data-anim="6102:806"] { translate: 0 79px; transition: translate 1500ms var(--ease-out) 800ms; }
+[data-anim="6102:806"].is-in { translate: 0 0; }
+[data-anim="6102:808"] { translate: 0 72px; transition: translate 1500ms var(--ease-out) 2300ms; }
+[data-anim="6102:808"].is-in { translate: 0 0; }
+[data-anim="6102:809"] { opacity: 0; transition: opacity 1500ms var(--ease-out) 3800ms; }
+[data-anim="6102:809"].is-in { opacity: 1; }
+[data-anim="6102:811"] { translate: 0 29px; transition: translate 1500ms var(--ease-out) 3800ms; }
+[data-anim="6102:811"].is-in { translate: 0 0; }
+[data-anim="6102:813"] { translate: 29px 0; transition: translate 1500ms var(--ease-out) 3800ms; }
+[data-anim="6102:813"].is-in { translate: 0 0; }
+
+/* ---------- S2 Proofbar — the one loop that stays a loop ---------- */
+/* Loop Track (6102:391) — translateX 0 -> -853px, 16000ms, linear, infinite. */
+@keyframes chronon-marquee {
+  from { translate: 0px 0; }
+  to   { translate: -853px 0; }
+}
+[data-anim="6102:391"] { translate: 0px 0; }
+[data-anim="6102:391"].is-in {
+  animation: chronon-marquee 16000ms linear infinite;
+}
+
+/* ---------- reduced motion: final state, no transition ---------- */
+@media (prefers-reduced-motion: reduce) {
+  [data-anim] {
+    translate: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}

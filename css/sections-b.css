@@ -1,0 +1,575 @@
+/* ============================================================
+   PART 4 — SECTIONS S7 – S12
+   ============================================================ */
+
+/* Every <video> fill: object-fit: cover, filling its container. */
+.video-fill {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* ============================================================
+   S7 — Ethymology (6102:655)   [Figma spelling kept]
+   ============================================================ */
+.ethymology {
+  position: absolute;
+  left: 0;
+  top: 5574px;
+  width: 1920px;
+  height: 654px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(1, minmax(0, 1fr));
+  column-gap: 8px;
+  row-gap: 8px;
+  padding: 59px 105px;
+  overflow: clip;
+}
+/* Why 'Chronon' (Etymology) (6102:656) */
+.why-chronon-etymology {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 180px;
+  background: var(--colors-primary-500, #E75146);
+  overflow: clip;
+}
+/* Why 'Chronon' — Mask (6102:657) */
+.eth-h-mask { position: relative; width: 762px; height: 66px; overflow: clip; flex-shrink: 0; }
+/* (6102:658) */
+.eth-heading {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 762px;
+  color: var(--colors-text-900, #0B0D0F);
+  font-family: Manrope;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 66px;
+}
+/* Chronon (n.) — physics: the smallest possible — Mask (6102:659) */
+.eth-b-mask { position: relative; width: 762px; height: 240px; overflow: clip; flex-shrink: 0; }
+/* (6102:660) */
+.eth-body {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 762px;
+  font-family: Manrope;
+  font-weight: 400;
+  color: var(--colors-primary-900, #39100D);
+  word-break: break-word;
+}
+.eth-body .w-extrabold {
+  font-family: Manrope;
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 30px;
+  color: #39100D;
+}
+.eth-body .w-regular { font-size: 22px; line-height: 30px; }
+
+/* Vector (6102:661) */
+.eth-vector {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  align-self: stretch;
+  position: relative;
+  aspect-ratio: 1778.2823486328125 / 1300;
+  flex-shrink: 0;
+}
+.eth-vector img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; display: block; }
+
+
+/* ============================================================
+   S8 — What We Believe (6102:683)
+
+   NOTE on the box model: the spec gives `padding: 180px` together
+   with `border: 120px solid`. 1920 - (2 x 180) = 1560, which is
+   exactly the width of the "What We Believe" mask (6102:684) and
+   comfortably holds the 1540px Belief Grid — so the stated 180px is
+   the inset measured from the section's OUTER edge, of which the
+   120px frame already supplies 120. 60px of CSS padding therefore
+   reproduces the stated 180px inset and the required 1560px content
+   box. Applying both literally would give a 1320px content box and
+   clip 240px off the belief copy.
+   ============================================================ */
+.what-we-believe {
+  position: absolute;
+  left: 0;
+  top: 6228px;
+  width: 1920px;
+  height: 730px;
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 60px;                /* + 120px border = the stated 180px inset */
+  background: var(--colors-secondary-500, #25A0B3);
+  border: 120px solid var(--colors-text-900, #0B0D0F);
+  overflow: clip;
+}
+/* What We Believe — Mask (6102:684) */
+.wwb-h-mask { position: relative; width: 1560px; height: 66px; overflow: clip; flex-shrink: 0; }
+/* (6102:685) */
+.wwb-heading {
+  position: absolute;
+  left: 1560px;
+  top: 0;
+  transform: translateX(-100%);
+  width: 1560px;
+  color: var(--colors-text-900, #0B0D0F);
+  text-align: right;
+  font-family: Manrope;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 66px;
+}
+/* Belief Grid (6102:686) */
+.belief-grid {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  align-items: flex-start;
+  width: 1540px;
+  overflow: clip;
+  flex-shrink: 0;
+}
+/* Frame — row 1 (6102:687) and row 2 (6102:702) */
+.belief-row {
+  position: relative;
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+  width: 100%;
+  overflow: clip;
+  flex-shrink: 0;
+}
+/* 6102:688 / 695 / 703 / 710 */
+.belief-card {
+  position: relative;
+  display: flex;
+  flex: 1 0 0;
+  gap: 24px;
+  align-items: flex-start;
+  min-width: 1px;
+  overflow: clip;
+}
+/* Rectangle — 6102:689 / 696 / 704 / 711 */
+.belief-rule {
+  position: relative;
+  width: 8px;
+  align-self: stretch;
+  background: var(--colors-secondary-200, #BADDE4);
+  flex-shrink: 0;
+}
+/* Frame — 6102:690 / 697 / 705 / 712 */
+.belief-copy {
+  position: relative;
+  display: flex;
+  flex: 1 0 0;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  min-width: 1px;
+  overflow: clip;
+}
+.belief-title-mask { position: relative; width: 714px; height: 32px; overflow: clip; flex-shrink: 0; }
+.belief-title {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 714px;
+  color: var(--colors-text-900, #0B0D0F);
+  font-family: Manrope;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 32px;
+}
+.belief-body-mask { position: relative; width: 714px; height: 60px; overflow: clip; flex-shrink: 0; }
+.belief-body {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 714px;
+  color: var(--colors-secondary-800, #083036);
+  opacity: 0.85;
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30px;
+}
+
+
+/* ============================================================
+   S9 — Network / Reach (6102:752)
+   ============================================================ */
+.network-reach {
+  position: absolute;
+  left: 0;
+  top: 6958px;
+  width: 1920px;
+  height: 540px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 180px;
+  background: #0B0D0F;
+  overflow: clip;
+}
+/* Ocean and ground, mapped — Mask (6102:753) */
+.nr-h-mask { position: relative; width: 706px; height: 132px; overflow: clip; flex-shrink: 0; }
+/* (6102:754) */
+.nr-heading {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 706px;
+  color: var(--colors-misc-white, #FFF);
+  font-family: Manrope;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 66px;
+}
+/* Direct ocean lanes across the Atlantic, Pacifi — Mask (6102:755) */
+.nr-b-mask { position: relative; width: 741px; height: 90px; overflow: clip; flex-shrink: 0; }
+/* (6102:756) */
+.nr-body {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 741px;
+  color: #D4D5D6;
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30px;
+}
+
+
+/* ============================================================
+   S10 — Oceand + Land Freight (6102:771)   [Figma spelling kept]
+   ============================================================ */
+.oceand-land-freight {
+  position: absolute;
+  left: 960px;
+  top: 6958px;
+  width: 960px;
+  height: 540px;
+  overflow: clip;
+}
+/* plate (6102:772) */
+.olf-plate {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 960px;
+  height: 540px;
+  background: var(--colors-text-900, #0B0D0F);
+}
+/* Ocean + Land Freight - Video (6102:773) */
+.olf-video { position: absolute; left: 0; top: 0; width: 960px; height: 540px; }
+
+
+/* ============================================================
+   S11 — Sustainability (6140:488)
+   ============================================================ */
+.sustainability {
+  position: absolute;
+  left: 0;
+  top: 7498px;
+  width: 1920px;
+  height: 651px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 164px 180px;
+}
+/* Clean Ocean - Video (6102:774) */
+.clean-ocean-video { position: absolute; left: 0; top: 0; width: 1920px; height: 651px; overflow: clip; }
+/* plate (6102:775) */
+.co-plate {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 651px;
+  background: var(--colors-text-900, #0B0D0F);
+}
+/* Clean Ocean - Video 1 (6102:776) */
+.co-video { position: absolute; left: 0; right: 0; top: 0; aspect-ratio: 1920 / 651; }
+.co-video__inner { position: absolute; inset: 0; mix-blend-mode: lighten; overflow: hidden; }
+/* Sustainability Text Box (6102:777) */
+.sustainability-text-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-end;
+  width: 1349px;
+  height: 245px;
+  padding: 16px 120px;
+  background: #D4D5D6;
+  overflow: clip;
+  flex-shrink: 0;
+}
+/* Fewer empty legs wrapper (6102:778) */
+.sus-h-wrap {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 89px;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: clip;
+  flex-shrink: 0;
+}
+/* (6102:779) */
+.sus-heading {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 538px;
+  height: 89px;
+  color: var(--neutral-900, #0B0D0F);
+  text-align: right;
+  font-family: Manrope;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 72px;
+  flex-shrink: 0;
+}
+/* Every route is planned… wrapper (6102:780) */
+.sus-b-wrap {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 69px;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: clip;
+  flex-shrink: 0;
+}
+/* (6102:781) */
+.sus-body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 1013px;
+  height: 69px;
+  color: var(--neutral-800, #292C30);
+  text-align: right;
+  text-shadow: 0 4px 6px var(--_shadow-colors-md, rgba(0, 0, 0, 0.10));
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30px;
+  flex-shrink: 0;
+}
+
+
+/* ============================================================
+   S12 — Closing CTA + Footer (6140:489)
+   ============================================================ */
+.closing-cta-footer {
+  position: absolute;
+  left: 0;
+  top: 8149px;
+  width: 1920px;
+  height: 1080px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-end;
+}
+/* Closing CTA (6102:800) */
+.closing-cta {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+/* Closing CTA - Background Layer (6102:801) */
+.closing-cta-bg {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 1080px;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 220px 180px;
+  background: #0B0D0F;
+  flex-shrink: 0;
+}
+/* Closing CTA (6102:802) */
+.closing-cta-inner {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  padding-top: 209px;
+  padding-bottom: 468px;
+}
+.closing-cta-inner__fill { position: absolute; inset: 0; opacity: 0.4; overflow: hidden; pointer-events: none; }
+.closing-cta-inner__fill img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; max-width: none; }
+/* Closing CTA Text plate (6102:803) */
+.closing-cta-text-plate {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 1920px;
+  height: 407px;
+  align-items: flex-start;
+  padding: 120px;
+  background: var(--colors-text-900, #0B0D0F);
+  filter: drop-shadow(0 20px 12.5px var(--_shadow-colors-xl, rgba(0, 0, 0, 0.10)));
+  flex-shrink: 0;
+}
+/* Closing CTA Text inner (6102:804) */
+.closing-cta-text {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-start;
+  width: 1000px;
+  flex-shrink: 0;
+}
+/* Your cargo has a deadline. So do we. — Mask (6102:805) */
+.cc-h-mask { position: relative; width: 1000px; height: 66px; overflow: clip; flex-shrink: 0; }
+/* (6102:806) */
+.cc-heading {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1000px;
+  color: #E7E7E8;
+  font-family: Manrope;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 66px;
+}
+/* Tell us the shipment, the deadline, and the co — Mask (6102:807) */
+.cc-b-mask { position: relative; width: 900px; height: 60px; overflow: clip; flex-shrink: 0; }
+/* (6102:808) */
+.cc-body {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 900px;
+  color: #D4D5D6;
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30px;
+}
+/* CTA - Request (6102:809) */
+.cc-cta {
+  position: absolute;
+  left: 1264px;
+  top: 478px;
+  width: 480px;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05));
+}
+/* REQUEST A CONSULTATION — Mask (6102:810) */
+.cc-cta-mask { position: relative; width: 320px; height: 24px; overflow: clip; flex-shrink: 0; }
+/* (6102:811) */
+.cc-cta-label { position: absolute; left: 160px; top: 12px; transform: translate(-50%, -50%); }
+
+/* Footer (6102:851) */
+.footer {
+  position: relative;
+  display: grid;
+  width: 1920px;
+  height: 301px;
+  padding: 56px 56px 80px 180px;
+  row-gap: 10px;
+  grid-template-columns: 300px 1439px;
+  grid-template-rows: minmax(0, 3fr);
+  overflow: clip;
+  flex-shrink: 0;
+}
+/* Chronon Logo (6102:852) */
+.footer-logo {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+  align-self: start;
+  position: relative;
+  width: 205px;
+  height: 150px;
+  flex-shrink: 0;
+}
+/* Menu Background (6102:853) */
+.footer-menu-background {
+  position: absolute;
+  left: 578px;
+  right: 134px;                 /* -> width 1208px */
+  top: 89px;
+  height: 100px;
+  background: var(--colors-text-900, #0B0D0F);
+  box-shadow: 0 20px 25px 0 var(--_shadow-colors-xl, rgba(0, 0, 0, 0.10));
+}
+/* HOME / SERVICES / ... — Mask (6102:854) */
+.footer-nav-mask {
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
+  width: 1405px;
+  height: 165px;
+  overflow: clip;
+  flex-shrink: 0;
+}
+/* (6102:855) */
+.footer-nav-text {
+  position: absolute;
+  left: 702.5px;
+  top: 82.5px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 1405px;
+  height: 55px;                 /* 55px here, 165px in the hero header */
+  color: var(--colors-misc-white, #FFF);
+  text-align: center;
+  text-shadow: 0 4px 6px rgba(0, 0, 0, 0.10);
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 24px;
+  white-space: pre-wrap;
+}

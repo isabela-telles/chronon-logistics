@@ -1,0 +1,803 @@
+/* ============================================================
+   PART 4 — SECTIONS S1 – S6
+   Class names follow the Figma layer names; every element also
+   carries data-layer="<exact Figma layer name>" for traceability.
+   ============================================================ */
+
+/* ---------- shared primitives ---------- */
+p { margin: 0; }
+
+.arrow-slot {                 /* 6102:19 / 6102:25 / 6102:576 / 6102:812 */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+.arrow-rot  { transform: rotate(90deg); flex: none; }
+.arrow-box  { position: relative; width: 32px; height: 32px; overflow: clip; }
+.arrow-group { position: absolute; inset: 14.59%; }
+.arrow-group img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; display: block; }
+
+.cta-button {                 /* CTA - Request / CTA - See */
+  display: flex;
+  height: 64px;
+  padding: 0 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: var(--radius-12, 12px);
+  border: 1px solid var(--colors-background-secondary, #F5F5F5);
+  background: var(--colors-text-900, #0B0D0F);
+}
+.cta-label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #FFF;
+  text-align: center;
+  font-family: Manrope;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+/* Header + Footer menu links (6102:10 / 6102:855).
+   The menu string itself is unchanged — each word is wrapped in an anchor that
+   jumps to its section, the " / " separators stay plain text. The nav text
+   layer is a column flex container, so .nav-line keeps the whole line a single
+   block-level flex item, exactly as the bare text node was. Links inherit the
+   layer's colour, weight and text-shadow, so the rendering is identical. */
+.nav-line { display: block; }
+.nav-line a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* ============================================================
+   S1 — Hero Section (6102:3)
+   ============================================================ */
+.hero-section {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 1080px;
+  background: var(--colors-text-900, #0B0D0F);
+  overflow: clip;
+}
+
+/* Hero Image (6102:5) */
+.hero-image { position: absolute; left: -4px; top: -4px; width: 1928px; height: 1084px; }
+.hero-image__fill {
+  position: absolute;
+  inset: 0;
+  opacity: 0.4;
+  overflow: hidden;
+  pointer-events: none;
+}
+.hero-image__fill img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; max-width: none; }
+
+/* Header (6102:6) */
+.hero-header {
+  position: absolute;
+  left: 50%;
+  top: calc(50% - 389.5px);
+  transform: translate(-50%, -50%);
+  display: grid;
+  width: 1920px;
+  height: 301px;
+  padding: 56px 56px 80px 180px;
+  row-gap: 10px;
+  grid-template-columns: 300px 1439px;
+  grid-template-rows: minmax(0, 3fr);
+  overflow: clip;
+}
+
+/* Chronon Logo (6102:7) */
+.hero-logo {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+  align-self: start;
+  position: relative;
+  width: 205px;
+  height: 150px;
+  flex-shrink: 0;
+}
+.logo-inner { position: absolute; inset: -3.33% -12.2% -30% -12.2%; }
+.logo-inner img { width: 100%; height: 100%; max-width: none; }
+
+/* Menu Background (6102:8) */
+.hero-menu-background {
+  position: absolute;
+  left: 547px;
+  right: 116px;                 /* -> width 1257px */
+  top: 89px;
+  height: 100px;
+  background: var(--colors-text-900, #0B0D0F);
+  box-shadow: 0 20px 25px 0 var(--_shadow-colors-xl, rgba(0, 0, 0, 0.10));
+}
+
+/* HOME / SERVICES / OCEAN FREIGHT / GROUND — Mask (6102:9) */
+.hero-nav-mask {
+  grid-column: 2;
+  grid-row: 1;
+  position: relative;
+  width: 1405px;
+  height: 165px;
+  overflow: clip;
+  flex-shrink: 0;
+}
+/* HOME / SERVICES / ... (6102:10) */
+.hero-nav-text {
+  position: absolute;
+  left: 702.5px;
+  top: 82.5px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 1405px;
+  height: 165px;
+  color: var(--colors-misc-white, #FFF);
+  text-align: center;
+  text-shadow: 0 4px 6px rgba(0, 0, 0, 0.10);
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 24px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Hero Section Middle (6102:11) */
+.hero-middle {
+  position: absolute;
+  left: -4px;
+  top: 334px;
+  width: 1924px;
+  height: 414px;
+  background: var(--colors-text-900, #0B0D0F);
+  filter: drop-shadow(0 20px 12.5px var(--_shadow-colors-xl, rgba(0, 0, 0, 0.10)));
+}
+
+/* There's a smallest possible unit of time — Mask (6102:12) */
+.hero-headline-mask { position: absolute; left: 184px; top: 105px; width: 1219px; height: 152px; overflow: clip; }
+/* (6102:13) */
+.hero-headline {
+  position: absolute;
+  left: 0;
+  top: 72px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--colors-misc-white, #FFF);
+  text-shadow: 0 10px 15px rgba(0, 0, 0, 0.10);
+  font-family: Manrope;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 72px;
+  white-space: nowrap;
+}
+.hero-headline p:first-child { margin-bottom: 0; }
+
+/* Chronon ships by sea and by land, for ca — Mask (6102:14) */
+.hero-sub-mask { position: absolute; left: 184px; top: 297px; width: 1013px; height: 48px; overflow: clip; }
+/* (6102:15) */
+.hero-sub {
+  position: absolute;
+  left: 0;
+  top: 24px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 1013px;
+  height: 48px;
+  color: var(--colors-text-50, #E7E7E8);
+  text-shadow: 0 4px 6px var(--_shadow-colors-md, rgba(0, 0, 0, 0.10));
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30px;
+}
+
+/* CTA - Request (6102:16) */
+.hero-cta-request {
+  position: absolute;
+  left: calc(50% + 300px);
+  top: 797px;
+  width: 480px;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05));
+}
+/* REQUEST A CONSULTATION — Mask (6102:17) */
+.hero-cta-request-mask { position: relative; width: 320px; height: 24px; overflow: clip; flex-shrink: 0; }
+/* (6102:18) */
+.hero-cta-request-label { position: absolute; left: 160px; top: 12px; transform: translate(-50%, -50%); }
+
+/* CTA - See (6102:22) */
+.hero-cta-see {
+  position: absolute;
+  left: calc(50% + 300px);
+  top: 891px;
+  width: 480px;
+  filter: drop-shadow(0 1px 1px var(--_shadow-colors-sm, rgba(0, 0, 0, 0.05)));
+}
+/* SEE OUR SERVICES — Mask (6102:23) */
+.hero-cta-see-mask { position: relative; width: 223px; height: 24px; overflow: clip; flex-shrink: 0; }
+/* (6102:24) */
+.hero-cta-see-label { position: absolute; left: 111.5px; top: 12px; transform: translate(-50%, -50%); }
+
+
+/* ============================================================
+   S2 — Proofbar (6102:97)
+   ============================================================ */
+.proofbar {
+  position: absolute;
+  left: 0;
+  top: 1080px;
+  width: 1920px;
+  height: 1080px;
+  background: #0B0D0F;
+  overflow: clip;
+}
+
+/* Coverage (6102:314) / Delivery (6102:245) / 24-7 (6102:173) / Team (6102:98).
+   Figma "contents" groups: transparent wrappers whose only job is to carry
+   the row animation. Children keep section-relative coordinates. */
+.proof-row { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+
+.proof-plate { position: absolute; left: 0; width: 960px; height: 240px; }
+.proof-stat {
+  position: absolute;
+  left: 325px;
+  transform: translateY(-50%);
+  width: 635px;
+  height: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--colors-text-900, #0B0D0F);
+  text-shadow: 0 1px 2px var(--_shadow-colors-sm, rgba(0, 0, 0, 0.05));
+  font-family: Manrope;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 60px;
+}
+.proof-text {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-shadow: 0 1px 2px var(--_shadow-colors-sm, rgba(0, 0, 0, 0.05));
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 40px;
+}
+.proof-icon {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  overflow: clip;
+  filter: drop-shadow(0 1px 1px var(--_shadow-colors-sm, rgba(0, 0, 0, 0.05)));
+}
+.proof-icon img { width: 100%; height: 100%; max-width: none; display: block; }
+
+/* -- Coverage (6102:314) -- */
+.coverage-plate { top: 0; background: var(--colors-primary-500, #E75146); }                       /* 6102:315 */
+.coverage-text  { inset: 154px 1021px 901px 325px; color: var(--colors-primary-900, #39100D); }   /* 6102:316 */
+.coverage-stat  { top: 109px; }                                                                   /* 6102:317 */
+.coverage-icon  { left: 104px; top: 40px; }                                                       /* 6102:318 Globe 1 */
+.coverage-icon .g { position: absolute; inset: 0 0.08% 0.08% 0; }
+
+/* -- Delivery (6102:245) -- */
+.delivery-plate { top: 240px; background: var(--colors-secondary-500, #25A0B3); }                 /* 6102:246 */
+.delivery-text  {                                                                                 /* 6102:247 */
+  left: calc(50% - 635px);
+  top: calc(50% - 138.5px);
+  transform: translateY(-50%);
+  width: 635px;
+  height: 25px;
+  color: var(--colors-secondary-900, #083036);
+}
+.delivery-stat  { left: calc(50% - 635px); top: 338px; }                                          /* 6102:248 */
+
+/* Globe 2 (6102:249) — 62 separate vector layers */
+.globe-2 {
+  position: absolute;
+  left: 5.68%;
+  right: 85.99%;
+  top: calc(50% - 180px);
+  transform: translateY(-50%);
+  aspect-ratio: 72 / 72;
+  overflow: clip;
+  filter: drop-shadow(0 1px 1px var(--_shadow-colors-sm, rgba(0, 0, 0, 0.05)));
+}
+.globe-2 .g { position: absolute; inset: 0; }
+.globe-2 .v { position: absolute; }
+.globe-2 .v img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; display: block; }
+
+/* -- 24/7 (6102:173) -- */
+.t247-plate { top: 480px; background: var(--colors-tertiary-500, #4882C9); }                      /* 6102:174 */
+.t247-stat  { top: 587px; left: calc(50% - 635px); }                                              /* 6102:175 */
+.t247-text  {                                                                                     /* 6102:176 */
+  left: 325px;
+  top: 640.5px;
+  transform: translateY(-50%);
+  width: 635px;
+  height: 25px;
+  color: var(--colors-tertiary-900, #0B1828);
+}
+.t247-icon  { left: 108px; top: 520px; }                                                          /* 6102:177 Globe 3 */
+.t247-icon .g { position: absolute; inset: 0 0.07% 0.07% 0; }
+
+/* -- Team (6102:98) -- */
+.team-plate { top: 720px; background: var(--colors-text-100, #D4D5D6); }                          /* 6102:99  */
+.team-stat  { top: 834px; }                                                                       /* 6102:100 */
+.team-text  {                                                                                     /* 6102:101 */
+  left: 325px;
+  top: 887.5px;
+  transform: translateY(-50%);
+  width: 635px;
+  height: 25px;
+  color: var(--colors-text-500, #292C30);
+}
+.team-icon  { left: 108px; top: 760px; }                                                          /* 6102:102 Frame */
+.team-icon .g { position: absolute; inset: 0 0.08% 0.08% 0; }
+
+/* Warehouse Image (6102:388) */
+.warehouse-image { position: absolute; left: 960px; top: 0; width: 960px; height: 960px; overflow: clip; }
+.warehouse {                                                                                      /* 6102:389 */
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 960px;
+  height: 960px;
+}
+.warehouse__fill { position: absolute; inset: 0; opacity: 0.4; overflow: hidden; pointer-events: none; }
+.warehouse__fill img { position: absolute; left: -57.55%; top: 0.01%; width: 177.81%; height: 100.02%; max-width: none; }
+
+/* Motion - Continents (6102:390) */
+.motion-continents {
+  position: absolute;
+  left: 0;
+  top: 1000px;
+  width: 1920px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: clip;
+}
+/* Loop Track (6102:391) */
+.loop-track { position: relative; width: 5086px; height: 64px; flex-shrink: 0; }
+.loop-track .globe-icon { position: absolute; top: 20px; width: 24px; height: 24px; }
+.loop-track .continents {
+  position: absolute;
+  top: 32px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 765px;
+  height: 64px;
+  color: #FFF;
+  text-align: center;
+  font-family: Manrope;
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 24px;
+  white-space: pre-wrap;
+}
+
+
+/* ============================================================
+   S3 — Positioning Intro (6102:441)
+   ============================================================ */
+.positioning-intro {
+  position: absolute;
+  left: 0;
+  top: 2160px;
+  width: 1920px;
+  height: 1080px;
+  background: var(--colors-primary-500, #E75146);
+  border: 120px solid var(--colors-text-900, #0B0D0F);
+  overflow: clip;
+}
+
+/* Freight run like a schedule — not a guess. — Mask (6102:445) */
+.pi-headline-mask { position: absolute; left: 180px; top: 393px; width: 707px; height: 132px; overflow: clip; }
+/* (6102:446) */
+.pi-headline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  color: var(--colors-text-900, #0B0D0F);
+  font-family: Manrope;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 66px;
+  word-break: break-word;
+}
+
+/* Most global freight quotes a window. We quote — Mask (6102:443) */
+.pi-body-mask { position: absolute; left: 180px; top: 565px; width: 707px; height: 120px; overflow: clip; }
+/* (6102:444) */
+.pi-body {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  color: var(--colors-primary-900, #39100D);
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30px;
+  word-break: break-word;
+}
+
+/* Ocean + Land Motion (6102:447) */
+.ocean-land-motion {
+  position: absolute;
+  left: 1049px;
+  top: -1px;
+  width: 632px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05));
+}
+.freight-plate { position: relative; width: 100%; aspect-ratio: 1480 / 986; flex-shrink: 0; }
+.freight-plate img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+
+/* ============================================================
+   S4 — Core Services (6102:478)
+   ============================================================ */
+.core-services {
+  position: absolute;
+  left: 0;
+  top: 3240px;
+  width: 1920px;
+  height: 832px;
+  padding-top: 153px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #0B0D0F;
+}
+/* Core Services inner (6102:479) */
+.core-services__inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  width: 1920px;
+  flex-shrink: 0;
+}
+/* Heading Block (6102:480) */
+.heading-block {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+  width: 1680px;
+  overflow: clip;
+  flex-shrink: 0;
+}
+/* What We Move, and How — Mask (6102:481) */
+.cs-h-mask { position: relative; width: 1200px; height: 56px; overflow: clip; flex-shrink: 0; }
+/* (6102:482) */
+.cs-heading {
+  position: absolute;
+  left: 0;
+  top: 28px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 1200px;
+  height: 56px;
+  color: #E7E7E8;
+  font-family: Manrope;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 66px;
+}
+/* Two networks, one timeline… — Mask (6102:483) */
+.cs-sub-mask { position: relative; width: 1200px; height: 32px; overflow: clip; flex-shrink: 0; }
+/* (6102:484) */
+.cs-sub {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1200px;
+  height: 32px;
+  color: #D4D5D6;
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30px;
+}
+/* Service Cards plate (6102:485) */
+.service-cards-plate {
+  position: relative;
+  width: 100%;
+  height: 396px;
+  background: var(--colors-text-900, #0B0D0F);
+  flex-shrink: 0;
+}
+/* Service Cards (6102:486) */
+.service-cards {
+  position: absolute;
+  left: 50%;
+  top: calc(50% + 94px);
+  transform: translate(-50%, -50%);
+  width: 1680px;
+  height: 396px;
+  overflow: clip;
+}
+.service-card {
+  position: absolute;
+  top: 59px;
+  width: 317px;
+  height: 300px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  background: var(--colors-secondary-500, #25A0B3);
+  overflow: clip;
+}
+.sc-num {
+  font-family: Manrope;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: normal;
+  color: var(--colors-secondary-900, #083036);
+  opacity: 0.5;
+  white-space: nowrap;
+}
+.sc-title {
+  font-family: Manrope;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 26px;
+  color: var(--colors-text-900, #0B0D0F);
+  min-width: 100%;
+  width: min-content;
+}
+.sc-body {
+  font-family: Manrope;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 22px;
+  color: var(--colors-secondary-900, #083036);
+  opacity: 0.85;
+  min-width: 100%;
+  width: min-content;
+}
+
+
+/* ============================================================
+   S5 — The Chronon Standard (6102:556)
+   ============================================================ */
+/* NOTE — S5 is the one section where the spec's own CSS is self-contradictory:
+   as a flex column the panel measures 1769px tall inside an 865px section, and
+   it overflowed ~900px into the Differentiator. The Figma frame this spec was
+   extracted from settles it: the panel is a FIXED 1920 x 865 whose children are
+   absolutely positioned, and "Chronon - Logo Vector" (6102:579) is a SIBLING of
+   the panel at x:120 y:120 — the artwork on the left, the copy on the right —
+   which is also what its translateX(-600px) entrance implies. Coordinates below
+   are the frame's own; the 120px frame is drawn as an overlay so it does not
+   shift that coordinate origin. */
+.chronon-standard {
+  position: absolute;
+  left: 0;
+  top: 4072px;
+  width: 1920px;
+  height: 865px;
+}
+/* The Chronon Standard panel (6102:557) */
+.chronon-standard__panel {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 865px;
+  background: var(--colors-tertiary-500, #4882C9);
+  overflow: clip;
+}
+.chronon-standard__panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 120px solid var(--colors-text-900, #0B0D0F);
+  pointer-events: none;
+}
+/* PREMIUM SERVICE — Mask (6102:558) */
+.cs2-eyebrow-mask { position: absolute; left: 1585px; top: 200px; width: 155px; height: 19px; overflow: clip; }
+/* (6102:559) */
+.cs2-eyebrow {
+  position: absolute;
+  left: 155px;
+  top: 0;
+  transform: translateX(-100%);
+  color: var(--colors-tertiary-100, #0B0D0F);
+  text-align: right;
+  font-family: Manrope;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: normal;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+/* The Chronon Standard — Mask (6102:560) */
+.cs2-title-mask { position: absolute; left: 1126px; top: 259px; width: 614px; height: 66px; overflow: clip; }
+/* (6102:561) */
+.cs2-title {
+  position: absolute;
+  left: 614px;
+  top: 0;
+  transform: translateX(-100%);
+  color: var(--colors-text-900, #0B0D0F);
+  text-align: right;
+  font-family: Manrope;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 66px;
+  white-space: nowrap;
+}
+/* Some cargo doesn't get a standard timeline: cl — Mask (6102:562) */
+.cs2-body-mask { position: absolute; left: 640px; top: 365px; width: 1100px; height: 136px; overflow: clip; }
+/* (6102:563) */
+.cs2-body {
+  position: absolute;
+  left: 1100px;
+  top: 0;
+  transform: translateX(-100%);
+  width: 1100px;
+  color: var(--colors-tertiary-900, #0B1828);
+  text-align: right;
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30px;
+  word-break: break-word;
+}
+/* Capability Tags (6102:564) */
+.capability-tags {
+  position: absolute;
+  left: 919px;
+  top: 541px;
+  width: 821px;
+  height: 20px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  justify-content: flex-end;
+  overflow: clip;
+  flex-shrink: 0;
+}
+.cap-tag {
+  position: relative;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  overflow: clip;
+  flex-shrink: 0;
+}
+.cap-dot { position: relative; width: 6px; height: 6px; flex-shrink: 0; }
+.cap-dot img { width: 100%; height: 100%; display: block; }
+.cap-label {
+  font-family: Manrope;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: normal;
+  color: var(--colors-text-900, #0B0D0F);
+  white-space: nowrap;
+}
+/* CTA - Request (6102:574) */
+.cs2-cta {
+  position: absolute;
+  left: 1218px;
+  top: 601px;
+  width: 522px;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05));
+  flex-shrink: 0;
+}
+/* ASK ABOUT THE CHRONON STANDARD (6102:575) */
+.cs2-cta-label { position: relative; flex-shrink: 0; }
+/* Chronon - Logo Vector (6102:579) */
+.chronon-logo-vector { position: absolute; left: 120px; top: 120px; width: 528.846px; height: 625px; }
+.chronon-logo-vector img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; display: block; }
+
+
+/* ============================================================
+   S6 — Differentiator (6102:634)
+   ============================================================ */
+.differentiator {
+  position: absolute;
+  left: 0;
+  top: 4937px;
+  width: 1920px;
+  height: 637px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(1, minmax(0, 1fr));
+  column-gap: 8px;
+  row-gap: 8px;
+}
+/* Why Chronon (Differentiator) (6102:635) */
+.why-chronon {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1920px;
+  height: 637px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 180px;
+  background: #0B0D0F;
+  overflow: clip;
+}
+/* The only SLA measured in minutes — Mask (6102:636) */
+.diff-h-mask { position: relative; width: 641px; height: 132px; overflow: clip; flex-shrink: 0; }
+/* (6102:637) */
+.diff-heading {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 641px;
+  color: #E7E7E8;
+  font-family: Manrope;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 66px;
+}
+/* Most carriers commit to a delivery day. We com — Mask (6102:638) */
+.diff-b-mask { position: relative; width: 641px; height: 120px; overflow: clip; flex-shrink: 0; }
+/* (6102:639) */
+.diff-body {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 641px;
+  color: #D4D5D6;
+  font-family: Manrope;
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 30px;
+}
+/* Logistics - Video 1 (6102:640) */
+.logistics-video {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: stretch;
+  position: relative;
+  aspect-ratio: 3240 / 2160;
+  flex-shrink: 0;
+}
